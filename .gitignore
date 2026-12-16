@@ -1,0 +1,48 @@
+# Local environment files (preserve .env.example templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# External model clones & checkpoints
+_external_models/
+*.pt
+*.pth
+*.pth.tr
+*.tr
+*.bin
+*.onnx
+
+# Runtime & orchestration state
+.run/
+pids/
+*.pid
+*.pid.lock
+*.sqlite3
+*.db
+backend/storage/
+ai-service/data/
+backend/prisma/backups/*.sql
+
+# Dependencies, virtualenvs, caches & builds
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+coverage/
+frontend/coverage/
+*.tsbuildinfo
+
+# Reports & temporary Colab/experimental bundles
+reports/
+20261_*.pdf
+ai-service/*.zip
+ai-service/spikes/a1_export*/
+ai-service/_colab_*/
+
+# IDE
+.vscode/
